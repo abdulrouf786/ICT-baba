@@ -69,22 +69,6 @@
     "candle": "2026-11-19 20:25:00+00:00"
   },
   "pending_retests": {
-    "BTCUSDT|1h|Bearish FVG|SELL|2026-11-21 23:00:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1h",
-      "model": "Bearish FVG",
-      "direction": "SELL",
-      "low": 60336.99,
-      "high": 60345.0,
-      "formed_at": "2026-11-21 23:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BEARISH",
-      "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "filtered_at": "2026-11-22 08:00:00+00:00"
-    },
     "BTCUSDT|1h|Bearish Order Block|SELL|2026-11-22 02:00:00+00:00": {
       "pair": "BTCUSDT",
       "tf": "1h",
@@ -3268,7 +3252,7 @@
     "candle": "2026-11-19 22:59:00+00:00"
   },
   "XAUUSD|1m|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1795890987.5151021,
+    "sent_at": 1795910283.6120596,
     "candle": "2026-11-27 19:43:00+00:00"
   },
   "XAUUSD|15m|Bullish MSS / CHoCH|BUY": {
