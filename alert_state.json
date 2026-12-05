@@ -1552,12 +1552,13 @@
       "low": 1378.89,
       "high": 1387.08,
       "formed_at": "2026-12-05 12:00:00+00:00",
-      "status": "pending",
+      "status": "confirmed",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "confirmed_at": "2026-12-05 16:00:00+00:00"
     },
     "ETHUSDT|4h|Bearish Order Block|SELL|2026-12-05 12:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -1676,7 +1677,7 @@
     "candle": "2026-12-03 19:03:00+00:00"
   },
   "XAUUSD|15m|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1796493735.8196945,
+    "sent_at": 1796515129.7999902,
     "candle": "2026-12-04 21:30:00+00:00"
   },
   "XAUUSD|15m|Bearish OTE (62%-79%)|SELL": {
@@ -1788,7 +1789,7 @@
     "candle": "2026-11-02 09:00:00+00:00"
   },
   "XAUUSD|5m|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1796493734.7982762,
+    "sent_at": 1796515128.351823,
     "candle": "2026-12-04 21:50:00+00:00"
   },
   "BTCUSDT|15m|Bullish IFVG|BUY": {
@@ -1868,7 +1869,7 @@
     "candle": "2026-11-02 08:00:00+00:00"
   },
   "XAUUSD|15m|Bullish Mitigation Block|BUY": {
-    "sent_at": 1796493736.1435134,
+    "sent_at": 1796515130.3187423,
     "candle": "2026-12-04 21:30:00+00:00"
   },
   "ETHUSDT|15m|Liquidity Sweep / Turtle Soup|BUY": {
@@ -22065,9 +22066,36 @@
       "entry": 1288.06,
       "sl": 1378.89,
       "tp": 833.9099999999992,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-05 18:02:35.465302+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-05 16:00:00+00:00"
+    },
+    "indicator|BTCUSDT|4h|SELL|2026-12-05 12:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "4h",
+      "symbol": "BTCUSDT",
+      "model": "ICT Indicator: Bearish Sweep + MSS + FVG Retest",
+      "direction": "SELL",
+      "entry": 43205.8,
+      "sl": 61142.01,
+      "tp": 7333.380000000005,
+      "status": "active",
+      "created_at": "2026-12-05 23:58:58.307307+00:00",
+      "entry_candle": "2026-12-05 16:00:00+00:00"
+    },
+    "retest|ETHUSDT|4h|Bearish FVG|SELL|2026-12-05 12:00:00+00:00": {
+      "pair": "ETHUSDT",
+      "tf": "4h",
+      "symbol": "ETHUSDT",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "entry": 1312.84,
+      "sl": 1387.08,
+      "tp": 941.6399999999999,
+      "status": "active",
+      "created_at": "2026-12-05 23:59:03.973736+00:00",
+      "entry_candle": "2026-12-05 16:00:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -22131,7 +22159,7 @@
     "candle": "2026-11-04 13:23:00+00:00"
   },
   "XAUUSD|4h|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1796493737.8542614,
+    "sent_at": 1796515132.659328,
     "candle": "2026-12-04 16:00:00+00:00"
   },
   "PAXGUSDT|5m|Bearish MSS / CHoCH|SELL": {
@@ -22897,5 +22925,9 @@
   "indicator|BTCUSDT|1m|SELL|2026-12-05 09:03:00+00:00": {
     "sent_at": 1796462016.533372,
     "candle": "2026-12-05 09:12:00+00:00"
+  },
+  "indicator|BTCUSDT|4h|SELL|2026-12-05 12:00:00+00:00": {
+    "sent_at": 1796515138.307363,
+    "candle": "2026-12-05 16:00:00+00:00"
   }
 }
