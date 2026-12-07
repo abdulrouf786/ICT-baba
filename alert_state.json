@@ -229,22 +229,6 @@
       "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
       "filtered_at": "2026-12-02 16:00:00+00:00"
     },
-    "ETHUSDT|4h|Bullish Mitigation Block|BUY|2026-11-30 08:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "4h",
-      "model": "Bullish Mitigation Block",
-      "direction": "BUY",
-      "low": 1603.23,
-      "high": 1648.61,
-      "formed_at": "2026-11-30 08:00:00+00:00",
-      "status": "invalidated",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
-      "invalidated_at": "2026-12-04 04:00:00+00:00"
-    },
     "ETHUSDT|4h|Bullish Mitigation Block|BUY|2026-11-30 20:00:00+00:00": {
       "pair": "ETHUSDT",
       "tf": "4h",
@@ -1524,12 +1508,13 @@
       "low": 3749.06,
       "high": 3757.53,
       "formed_at": "2026-12-06 16:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BULLISH",
       "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-07 08:00:00+00:00"
     },
     "XAUUSD|4h|Bullish FVG|BUY|2026-12-06 20:00:00+00:00": {
       "pair": "XAUUSD",
@@ -22205,9 +22190,23 @@
       "entry": 3809.792,
       "sl": 3785.347,
       "tp": 3932.0169999999985,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-07 03:43:16.919868+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-07 08:00:00+00:00"
+    },
+    "indicator|PAXGUSDT|1h|SELL|2026-12-07 12:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1h",
+      "symbol": "PAXGUSDT",
+      "model": "ICT Indicator: Bearish Sweep + MSS + FVG Retest",
+      "direction": "SELL",
+      "entry": 3730.86,
+      "sl": 3792.72,
+      "tp": 3607.140000000001,
+      "status": "active",
+      "created_at": "2026-12-07 14:16:17.229606+00:00",
+      "entry_candle": "2026-12-07 13:00:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -23045,5 +23044,9 @@
   "indicator|PAXGUSDT|1h|BUY|2026-12-06 18:00:00+00:00": {
     "sent_at": 1796596115.7615037,
     "candle": "2026-12-06 21:00:00+00:00"
+  },
+  "indicator|PAXGUSDT|1h|SELL|2026-12-07 12:00:00+00:00": {
+    "sent_at": 1796652977.229654,
+    "candle": "2026-12-07 13:00:00+00:00"
   }
 }
