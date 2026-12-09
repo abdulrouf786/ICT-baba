@@ -15,8 +15,8 @@
   "XAUUSD|4h|Bearish FVG|SELL": "2026-10-30 16:00:00+00:00",
   "XAUUSD|4h|Bearish Order Block|SELL": "2026-10-30 16:00:00+00:00",
   "BTCUSDT|1m|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1795409730.0350914,
-    "candle": "2026-11-23 04:54:00+00:00"
+    "sent_at": 1796819902.607137,
+    "candle": "2026-12-09 12:37:00+00:00"
   },
   "BTCUSDT|1m|Bullish FVG|BUY": "2026-11-01 13:59:00+00:00",
   "BTCUSDT|1m|Bullish Order Block|BUY": "2026-11-01 13:59:00+00:00",
@@ -372,21 +372,6 @@
       "htf_4h": "BULLISH",
       "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
       "invalidated_at": "2026-12-04 09:30:00+00:00"
-    },
-    "XAUUSD|4h|Bullish FVG|BUY|2026-12-02 12:00:00+00:00": {
-      "pair": "XAUUSD",
-      "tf": "4h",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 3619.789,
-      "high": 3630.441,
-      "formed_at": "2026-12-02 12:00:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
     },
     "XAUUSD|4h|Bullish FVG|BUY|2026-12-02 16:00:00+00:00": {
       "pair": "XAUUSD",
@@ -1082,12 +1067,13 @@
       "low": 48980.0,
       "high": 50738.63,
       "formed_at": "2026-12-04 20:00:00+00:00",
-      "status": "pending",
+      "status": "filtered_trend",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "filtered_at": "2026-12-09 08:00:00+00:00"
     },
     "BTCUSDT|4h|Bearish Order Block|SELL|2026-12-04 20:00:00+00:00": {
       "pair": "BTCUSDT",
@@ -1443,12 +1429,13 @@
       "low": 1434.6,
       "high": 1438.56,
       "formed_at": "2026-12-09 00:25:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-09 12:30:00+00:00"
     },
     "ETHUSDT|5m|Bearish FVG|SELL|2026-12-09 00:55:00+00:00": {
       "pair": "ETHUSDT",
@@ -1458,12 +1445,13 @@
       "low": 1433.28,
       "high": 1433.89,
       "formed_at": "2026-12-09 00:55:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-09 12:30:00+00:00"
     },
     "ETHUSDT|5m|Bearish Order Block|SELL|2026-12-09 00:55:00+00:00": {
       "pair": "ETHUSDT",
@@ -1473,12 +1461,268 @@
       "low": 1433.48,
       "high": 1436.53,
       "formed_at": "2026-12-09 00:55:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-09 12:30:00+00:00"
+    },
+    "BTCUSDT|1m|Bullish FVG|BUY|2026-12-09 12:31:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 48810.6,
+      "high": 48882.49,
+      "formed_at": "2026-12-09 12:31:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|1m|Bullish Order Block|BUY|2026-12-09 12:31:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 48794.18,
+      "high": 48810.6,
+      "formed_at": "2026-12-09 12:31:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|1m|Bullish FVG|BUY|2026-12-09 12:32:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 48885.63,
+      "high": 48927.4,
+      "formed_at": "2026-12-09 12:32:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|1m|Bullish Order Block|BUY|2026-12-09 12:32:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 48794.18,
+      "high": 48810.6,
+      "formed_at": "2026-12-09 12:32:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|1m|Bullish Order Block|BUY|2026-12-09 12:36:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 48974.89,
+      "high": 49074.83,
+      "formed_at": "2026-12-09 12:36:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|1m|Bullish FVG|BUY|2026-12-09 12:37:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 49074.62,
+      "high": 49087.25,
+      "formed_at": "2026-12-09 12:37:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|1m|Bullish Order Block|BUY|2026-12-09 12:37:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 48974.89,
+      "high": 49074.83,
+      "formed_at": "2026-12-09 12:37:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish Mitigation Block|BUY|2026-12-09 12:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish Mitigation Block",
+      "direction": "BUY",
+      "low": 48452.04,
+      "high": 48557.69,
+      "formed_at": "2026-12-09 12:00:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish Mitigation Block|BUY|2026-12-09 12:05:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish Mitigation Block",
+      "direction": "BUY",
+      "low": 48452.04,
+      "high": 48557.69,
+      "formed_at": "2026-12-09 12:05:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish FVG|BUY|2026-12-09 12:15:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 48637.3,
+      "high": 48641.24,
+      "formed_at": "2026-12-09 12:15:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish FVG|BUY|2026-12-09 12:20:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 48687.89,
+      "high": 48700.0,
+      "formed_at": "2026-12-09 12:20:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish Order Block|BUY|2026-12-09 12:25:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 48521.86,
+      "high": 48637.3,
+      "formed_at": "2026-12-09 12:25:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish FVG|BUY|2026-12-09 12:30:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 48781.77,
+      "high": 48807.25,
+      "formed_at": "2026-12-09 12:30:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|5m|Bullish Order Block|BUY|2026-12-09 12:30:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 48521.86,
+      "high": 48637.3,
+      "formed_at": "2026-12-09 12:30:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|4h|Bullish Order Block|BUY|2026-12-09 04:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "4h",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 47222.72,
+      "high": 47874.08,
+      "formed_at": "2026-12-09 04:00:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|4h|Bullish FVG|BUY|2026-12-09 08:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "4h",
+      "model": "Bullish FVG",
+      "direction": "BUY",
+      "low": 47838.98,
+      "high": 47990.01,
+      "formed_at": "2026-12-09 08:00:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+    },
+    "BTCUSDT|4h|Bullish Order Block|BUY|2026-12-09 08:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "4h",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "low": 47222.72,
+      "high": 47874.08,
+      "formed_at": "2026-12-09 08:00:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BULLISH",
+      "htf_4h": "NEUTRAL",
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
     }
   },
   "BTCUSDT|1m|Bearish MSS / CHoCH|SELL": {
@@ -1502,8 +1746,8 @@
     "candle": "2026-11-02 10:49:00+00:00"
   },
   "BTCUSDT|5m|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1795381075.5897613,
-    "candle": "2026-11-22 20:50:00+00:00"
+    "sent_at": 1796819906.4040358,
+    "candle": "2026-12-09 12:30:00+00:00"
   },
   "BTCUSDT|5m|Bullish Mitigation Block|BUY": {
     "sent_at": 1793598479.4754505,
@@ -1626,8 +1870,8 @@
     "candle": "2026-11-04 14:00:00+00:00"
   },
   "BTCUSDT|4h|Bullish MSS / CHoCH|BUY": {
-    "sent_at": 1795989300.919561,
-    "candle": "2026-11-29 16:00:00+00:00"
+    "sent_at": 1796819911.9796755,
+    "candle": "2026-12-09 08:00:00+00:00"
   },
   "BTCUSDT|4h|Bullish Mitigation Block|BUY": {
     "sent_at": 1795359711.681292,
@@ -21918,9 +22162,10 @@
       "entry": 45500.0,
       "sl": 48980.0,
       "tp": 28100.0,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-05 01:19:18.572934+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-09 08:00:00+00:00"
     },
     "signal|ETHUSDT|4h|Bearish MSS / CHoCH|SELL|2026-12-04 20:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -22235,9 +22480,10 @@
       "entry": 1428.24,
       "sl": 1433.28,
       "tp": 1403.0400000000002,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-09 01:04:38.740262+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-09 12:30:00+00:00"
     },
     "retest|ETHUSDT|4h|Bearish FVG|SELL|2026-12-05 00:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -22251,6 +22497,45 @@
       "status": "active",
       "created_at": "2026-12-09 01:04:42.321847+00:00",
       "entry_candle": "2026-12-08 20:00:00+00:00"
+    },
+    "signal|BTCUSDT|1m|Bullish MSS / CHoCH|BUY|2026-12-09 12:37:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1m",
+      "symbol": "BTCUSDT",
+      "model": "Bullish MSS / CHoCH",
+      "direction": "BUY",
+      "entry": 49215.99,
+      "sl": 49087.25,
+      "tp": 49859.68999999999,
+      "status": "active",
+      "created_at": "2026-12-09 12:38:22.607095+00:00",
+      "entry_candle": ""
+    },
+    "signal|BTCUSDT|5m|Bullish MSS / CHoCH|BUY|2026-12-09 12:30:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "5m",
+      "symbol": "BTCUSDT",
+      "model": "Bullish MSS / CHoCH",
+      "direction": "BUY",
+      "entry": 49016.94,
+      "sl": 48807.25,
+      "tp": 50065.390000000014,
+      "status": "active",
+      "created_at": "2026-12-09 12:38:26.403991+00:00",
+      "entry_candle": ""
+    },
+    "signal|BTCUSDT|4h|Bullish MSS / CHoCH|BUY|2026-12-09 08:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "4h",
+      "symbol": "BTCUSDT",
+      "model": "Bullish MSS / CHoCH",
+      "direction": "BUY",
+      "entry": 48582.57,
+      "sl": 47990.01,
+      "tp": 51545.36999999999,
+      "status": "active",
+      "created_at": "2026-12-09 12:38:31.979632+00:00",
+      "entry_candle": ""
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
