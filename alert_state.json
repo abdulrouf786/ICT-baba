@@ -635,9 +635,55 @@
       "low": 1456.26,
       "high": 1479.5,
       "formed_at": "2026-12-11 04:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-14 04:00:00+00:00"
+    },
+    "PAXGUSDT|4h|Bearish Order Block|SELL|2026-12-14 00:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "4h",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3702.33,
+      "high": 3718.54,
+      "formed_at": "2026-12-14 00:00:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|4h|Bearish FVG|SELL|2026-12-14 04:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "4h",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3696.03,
+      "high": 3702.33,
+      "formed_at": "2026-12-14 04:00:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|4h|Bearish Order Block|SELL|2026-12-14 04:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "4h",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3702.33,
+      "high": 3718.54,
+      "formed_at": "2026-12-14 04:00:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
       "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
@@ -21568,6 +21614,45 @@
       "created_at": "2026-12-11 09:32:12.839832+00:00",
       "entry_candle": "",
       "closed_at": "2026-12-12 12:00:00+00:00"
+    },
+    "indicator|PAXGUSDT|5m|SELL|2026-12-14 09:55:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "5m",
+      "symbol": "PAXGUSDT",
+      "model": "ICT Indicator: Bearish Sweep + MSS + FVG Retest",
+      "direction": "SELL",
+      "entry": 3671.08,
+      "sl": 3677.41,
+      "tp": 3658.42,
+      "status": "active",
+      "created_at": "2026-12-14 10:13:33.618686+00:00",
+      "entry_candle": "2026-12-14 10:05:00+00:00"
+    },
+    "indicator|PAXGUSDT|15m|SELL|2026-12-14 08:30:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "15m",
+      "symbol": "PAXGUSDT",
+      "model": "ICT Indicator: Bearish Sweep + MSS + FVG Retest",
+      "direction": "SELL",
+      "entry": 3670.88,
+      "sl": 3696.03,
+      "tp": 3620.58,
+      "status": "active",
+      "created_at": "2026-12-14 10:13:35.042786+00:00",
+      "entry_candle": "2026-12-14 09:45:00+00:00"
+    },
+    "signal|PAXGUSDT|4h|Bearish MSS / CHoCH|SELL|2026-12-14 04:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "4h",
+      "symbol": "PAXGUSDT",
+      "model": "Bearish MSS / CHoCH",
+      "direction": "SELL",
+      "entry": 3682.57,
+      "sl": 3696.03,
+      "tp": 3615.27,
+      "status": "active",
+      "created_at": "2026-12-14 10:13:39.012931+00:00",
+      "entry_candle": ""
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -21963,8 +22048,8 @@
     "candle": "2026-11-26 10:00:00+00:00"
   },
   "PAXGUSDT|4h|Bearish MSS / CHoCH|SELL": {
-    "sent_at": 1795598975.6011665,
-    "candle": "2026-11-25 04:00:00+00:00"
+    "sent_at": 1797243219.012977,
+    "candle": "2026-12-14 04:00:00+00:00"
   },
   "indicator|ETHUSDT|15m|SELL|2026-11-10 15:45:00+00:00": {
     "sent_at": 1794333507.6261902,
@@ -22409,5 +22494,13 @@
   "indicator|PAXGUSDT|1h|SELL|2026-12-07 12:00:00+00:00": {
     "sent_at": 1796652977.229654,
     "candle": "2026-12-07 13:00:00+00:00"
+  },
+  "indicator|PAXGUSDT|5m|SELL|2026-12-14 09:55:00+00:00": {
+    "sent_at": 1797243213.6187332,
+    "candle": "2026-12-14 10:05:00+00:00"
+  },
+  "indicator|PAXGUSDT|15m|SELL|2026-12-14 08:30:00+00:00": {
+    "sent_at": 1797243215.0428314,
+    "candle": "2026-12-14 09:45:00+00:00"
   }
 }
