@@ -69,21 +69,6 @@
     "candle": "2026-11-19 20:25:00+00:00"
   },
   "pending_retests": {
-    "BTCUSDT|4h|Bearish Order Block|SELL|2026-12-10 12:00:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "4h",
-      "model": "Bearish Order Block",
-      "direction": "SELL",
-      "low": 49219.75,
-      "high": 50642.12,
-      "formed_at": "2026-12-10 12:00:00+00:00",
-      "status": "pending",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BEARISH",
-      "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
     "BTCUSDT|4h|Bearish Order Block|SELL|2026-12-10 20:00:00+00:00": {
       "pair": "BTCUSDT",
       "tf": "4h",
@@ -472,12 +457,13 @@
       "low": 3659.85,
       "high": 3667.47,
       "formed_at": "2026-12-16 08:00:00+00:00",
-      "status": "pending",
+      "status": "confirmed",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "confirmed_at": "2026-12-17 14:00:00+00:00"
     },
     "PAXGUSDT|1h|Bearish FVG|SELL|2026-12-16 09:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -503,12 +489,13 @@
       "low": 3659.85,
       "high": 3667.47,
       "formed_at": "2026-12-16 09:00:00+00:00",
-      "status": "pending",
+      "status": "confirmed",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "confirmed_at": "2026-12-17 14:00:00+00:00"
     },
     "PAXGUSDT|1h|Bearish Order Block|SELL|2026-12-16 13:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -525,6 +512,156 @@
       "htf_4h": "BEARISH",
       "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
       "invalidated_at": "2026-12-17 07:00:00+00:00"
+    },
+    "XAUUSD|1m|Bearish FVG|SELL|2026-12-17 15:21:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3671.557,
+      "high": 3673.766,
+      "formed_at": "2026-12-17 15:21:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "XAUUSD|1m|Bearish Order Block|SELL|2026-12-17 15:21:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1m",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3673.766,
+      "high": 3675.468,
+      "formed_at": "2026-12-17 15:21:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "XAUUSD|1m|Bearish Order Block|SELL|2026-12-17 15:23:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1m",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3673.766,
+      "high": 3675.468,
+      "formed_at": "2026-12-17 15:23:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "XAUUSD|1h|Bearish Order Block|SELL|2026-12-17 14:00:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1h",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3675.336,
+      "high": 3691.397,
+      "formed_at": "2026-12-17 14:00:00+00:00",
+      "status": "pending",
+      "quality_score": 3,
+      "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-17 15:20:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3659.69,
+      "high": 3660.3,
+      "formed_at": "2026-12-17 15:20:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish Order Block|SELL|2026-12-17 15:20:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3659.34,
+      "high": 3660.0,
+      "formed_at": "2026-12-17 15:20:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-17 15:21:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3656.42,
+      "high": 3660.02,
+      "formed_at": "2026-12-17 15:21:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish Order Block|SELL|2026-12-17 15:21:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3659.34,
+      "high": 3660.0,
+      "formed_at": "2026-12-17 15:21:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish Order Block|SELL|2026-12-17 15:22:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3659.34,
+      "high": 3660.0,
+      "formed_at": "2026-12-17 15:22:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-17 15:23:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3654.77,
+      "high": 3655.32,
+      "formed_at": "2026-12-17 15:23:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
     }
   },
   "BTCUSDT|1m|Bearish MSS / CHoCH|SELL": {
@@ -716,8 +853,8 @@
     "candle": "2026-11-02 03:30:00+00:00"
   },
   "XAUUSD|1m|Bearish MSS / CHoCH|SELL": {
-    "sent_at": 1795537240.5691855,
-    "candle": "2026-11-24 16:19:00+00:00"
+    "sent_at": 1797521064.256479,
+    "candle": "2026-12-17 15:23:00+00:00"
   },
   "XAUUSD|1m|Bearish Mitigation Block|SELL": {
     "sent_at": 1795134286.438926,
@@ -21558,9 +21695,10 @@
       "entry": 1370.17,
       "sl": 1417.9,
       "tp": 1274.71,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-16 14:27:53.432404+00:00",
-      "entry_candle": "2026-12-16 13:00:00+00:00"
+      "entry_candle": "2026-12-16 13:00:00+00:00",
+      "closed_at": "2026-12-17 14:00:00+00:00"
     },
     "indicator|ETHUSDT|4h|SELL|2026-12-15 00:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -21602,6 +21740,84 @@
       "created_at": "2026-12-16 14:28:04.624362+00:00",
       "entry_candle": "",
       "closed_at": "2026-12-17 07:00:00+00:00"
+    },
+    "signal|XAUUSD|1m|Bearish MSS / CHoCH|SELL|2026-12-17 15:23:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1m",
+      "symbol": "XAUUSD",
+      "model": "Bearish MSS / CHoCH",
+      "direction": "SELL",
+      "entry": 3668.917,
+      "sl": 3669.701,
+      "tp": 3664.9969999999994,
+      "status": "active",
+      "created_at": "2026-12-17 15:24:24.256428+00:00",
+      "entry_candle": ""
+    },
+    "signal|XAUUSD|1h|Bearish MSS / CHoCH|SELL|2026-12-17 14:00:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1h",
+      "symbol": "XAUUSD",
+      "model": "Bearish MSS / CHoCH",
+      "direction": "SELL",
+      "entry": 3668.751,
+      "sl": 3676.558,
+      "tp": 3629.7160000000013,
+      "status": "active",
+      "created_at": "2026-12-17 15:24:32.464668+00:00",
+      "entry_candle": ""
+    },
+    "signal|XAUUSD|1h|Bearish Mitigation Block|SELL|2026-12-17 14:00:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "1h",
+      "symbol": "XAUUSD",
+      "model": "Bearish Mitigation Block",
+      "direction": "SELL",
+      "entry": 3668.751,
+      "sl": 3676.558,
+      "tp": 3629.7160000000013,
+      "status": "active",
+      "created_at": "2026-12-17 15:24:32.996715+00:00",
+      "entry_candle": ""
+    },
+    "indicator|BTCUSDT|1h|BUY|2026-12-17 11:00:00+00:00": {
+      "pair": "BTCUSDT",
+      "tf": "1h",
+      "symbol": "BTCUSDT",
+      "model": "ICT Indicator: Bullish Sweep + MSS + FVG Retest",
+      "direction": "BUY",
+      "entry": 46006.02,
+      "sl": 43343.18,
+      "tp": 51331.69999999999,
+      "status": "active",
+      "created_at": "2026-12-17 15:24:40.036716+00:00",
+      "entry_candle": "2026-12-17 14:00:00+00:00"
+    },
+    "retest|PAXGUSDT|1h|Bearish Order Block|SELL|2026-12-16 08:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1h",
+      "symbol": "PAXGUSDT",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "entry": 3654.57,
+      "sl": 3667.47,
+      "tp": 3590.070000000002,
+      "status": "active",
+      "created_at": "2026-12-17 15:24:55.939507+00:00",
+      "entry_candle": "2026-12-17 14:00:00+00:00"
+    },
+    "retest|PAXGUSDT|1h|Bearish Order Block|SELL|2026-12-16 09:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1h",
+      "symbol": "PAXGUSDT",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "entry": 3654.57,
+      "sl": 3667.47,
+      "tp": 3590.070000000002,
+      "status": "active",
+      "created_at": "2026-12-17 15:24:56.475095+00:00",
+      "entry_candle": "2026-12-17 14:00:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -21993,8 +22209,8 @@
     "candle": "2026-11-10 10:00:00+00:00"
   },
   "XAUUSD|1h|Bearish MSS / CHoCH|SELL": {
-    "sent_at": 1797431255.5489275,
-    "candle": "2026-12-16 13:00:00+00:00"
+    "sent_at": 1797521072.4647186,
+    "candle": "2026-12-17 14:00:00+00:00"
   },
   "PAXGUSDT|4h|Bearish MSS / CHoCH|SELL": {
     "sent_at": 1797243219.012977,
@@ -22069,8 +22285,8 @@
     "candle": "2026-11-12 06:35:00+00:00"
   },
   "XAUUSD|1h|Bearish Mitigation Block|SELL": {
-    "sent_at": 1797431255.9685588,
-    "candle": "2026-12-16 13:00:00+00:00"
+    "sent_at": 1797521072.996767,
+    "candle": "2026-12-17 14:00:00+00:00"
   },
   "XAUUSD|4h|Bearish Mitigation Block|SELL": {
     "sent_at": 1795537250.8274992,
@@ -22459,5 +22675,9 @@
   "indicator|ETHUSDT|4h|SELL|2026-12-15 00:00:00+00:00": {
     "sent_at": 1797431274.9585516,
     "candle": "2026-12-16 08:00:00+00:00"
+  },
+  "indicator|BTCUSDT|1h|BUY|2026-12-17 11:00:00+00:00": {
+    "sent_at": 1797521080.0367675,
+    "candle": "2026-12-17 14:00:00+00:00"
   }
 }
