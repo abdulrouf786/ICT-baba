@@ -1056,12 +1056,13 @@
       "low": 1559.02,
       "high": 1561.95,
       "formed_at": "2026-12-19 23:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BULLISH",
       "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-20 02:10:00+00:00"
     }
   },
   "BTCUSDT|1m|Bearish MSS / CHoCH|SELL": {
@@ -22545,9 +22546,23 @@
       "entry": 1564.77,
       "sl": 1559.28,
       "tp": 1575.75,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-19 23:35:40.298443+00:00",
-      "entry_candle": "2026-12-19 23:34:00+00:00"
+      "entry_candle": "2026-12-19 23:34:00+00:00",
+      "closed_at": "2026-12-20 02:17:00+00:00"
+    },
+    "indicator|ETHUSDT|4h|BUY|2026-12-19 04:00:00+00:00": {
+      "pair": "ETHUSDT",
+      "tf": "4h",
+      "symbol": "ETHUSDT",
+      "model": "ICT Indicator: Bullish Sweep + MSS + FVG Retest",
+      "direction": "BUY",
+      "entry": 1564.01,
+      "sl": 1348.03,
+      "tp": 1995.97,
+      "status": "active",
+      "created_at": "2026-12-20 02:19:06.894253+00:00",
+      "entry_candle": "2026-12-19 20:00:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -23445,5 +23460,9 @@
   "indicator|ETHUSDT|1m|BUY|2026-12-19 23:32:00+00:00": {
     "sent_at": 1797723340.2984865,
     "candle": "2026-12-19 23:34:00+00:00"
+  },
+  "indicator|ETHUSDT|4h|BUY|2026-12-19 04:00:00+00:00": {
+    "sent_at": 1797733146.8942971,
+    "candle": "2026-12-19 20:00:00+00:00"
   }
 }
