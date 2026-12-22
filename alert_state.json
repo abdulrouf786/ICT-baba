@@ -1463,12 +1463,13 @@
       "low": 3612.15,
       "high": 3630.066,
       "formed_at": "2026-12-22 04:00:00+00:00",
-      "status": "pending",
+      "status": "confirmed",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "confirmed_at": "2026-12-22 12:00:00+00:00"
     },
     "PAXGUSDT|4h|Bearish FVG|SELL|2026-12-21 16:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -1493,9 +1494,85 @@
       "low": 3591.71,
       "high": 3611.64,
       "formed_at": "2026-12-22 04:00:00+00:00",
-      "status": "pending",
+      "status": "confirmed",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "confirmed_at": "2026-12-22 12:00:00+00:00"
+    },
+    "PAXGUSDT|1m|Bearish Mitigation Block|SELL|2026-12-22 17:53:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish Mitigation Block",
+      "direction": "SELL",
+      "low": 3571.46,
+      "high": 3572.92,
+      "formed_at": "2026-12-22 17:53:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-22 17:54:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3570.82,
+      "high": 3571.46,
+      "formed_at": "2026-12-22 17:54:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-22 17:56:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3570.73,
+      "high": 3570.77,
+      "formed_at": "2026-12-22 17:56:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-22 17:58:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish FVG",
+      "direction": "SELL",
+      "low": 3570.01,
+      "high": 3570.47,
+      "formed_at": "2026-12-22 17:58:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
+      "htf_1h": "BEARISH",
+      "htf_4h": "BEARISH",
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+    },
+    "PAXGUSDT|1m|Bearish Order Block|SELL|2026-12-22 17:58:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "low": 3570.77,
+      "high": 3570.82,
+      "formed_at": "2026-12-22 17:58:00+00:00",
+      "status": "pending",
+      "quality_score": 4,
+      "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
       "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
@@ -21009,9 +21086,10 @@
       "entry": 3627.5125,
       "sl": 3569.6115,
       "tp": 3917.017499999999,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-11-27 20:16:57.868348+00:00",
-      "entry_candle": "2026-11-27 12:00:00+00:00"
+      "entry_candle": "2026-11-27 12:00:00+00:00",
+      "closed_at": "2026-12-22 12:00:00+00:00"
     },
     "signal|ETHUSDT|1m|Bearish MSS / CHoCH|SELL|2026-11-27 20:16:00+00:00": {
       "pair": "ETHUSDT",
@@ -21064,9 +21142,10 @@
       "entry": 3646.6,
       "sl": 3569.65,
       "tp": 4031.349999999999,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-11-27 20:17:23.736999+00:00",
-      "entry_candle": "2026-11-27 16:00:00+00:00"
+      "entry_candle": "2026-11-27 16:00:00+00:00",
+      "closed_at": "2026-12-22 12:00:00+00:00"
     },
     "retest|BTCUSDT|1m|Bearish FVG|SELL|2026-11-28 02:42:00+00:00": {
       "pair": "BTCUSDT",
@@ -21829,9 +21908,10 @@
       "entry": 3732.996,
       "sl": 3586.679,
       "tp": 4025.63,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-04 18:34:05.250892+00:00",
-      "entry_candle": "2026-12-04 12:00:00+00:00"
+      "entry_candle": "2026-12-04 12:00:00+00:00",
+      "closed_at": "2026-12-22 12:00:00+00:00"
     },
     "retest|XAUUSD|4h|Bullish Order Block|BUY|2026-11-29 20:00:00+00:00": {
       "pair": "XAUUSD",
@@ -23289,9 +23369,10 @@
       "entry": 3596.174,
       "sl": 3612.894,
       "tp": 3512.574000000001,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-22 11:11:38.738849+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-22 12:00:00+00:00"
     },
     "signal|XAUUSD|4h|Bearish Mitigation Block|SELL|2026-12-22 04:00:00+00:00": {
       "pair": "XAUUSD",
@@ -23302,9 +23383,10 @@
       "entry": 3596.174,
       "sl": 3612.894,
       "tp": 3512.574000000001,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-22 11:11:39.171374+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-22 12:00:00+00:00"
     },
     "indicator|ETHUSDT|4h|SELL|2026-12-21 12:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -23341,9 +23423,10 @@
       "entry": 3580.47,
       "sl": 3597.16,
       "tp": 3497.0199999999995,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-22 11:12:03.416697+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-22 12:00:00+00:00"
     },
     "signal|PAXGUSDT|4h|Bearish Mitigation Block|SELL|2026-12-22 04:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -23354,9 +23437,49 @@
       "entry": 3580.47,
       "sl": 3597.16,
       "tp": 3497.0199999999995,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-22 11:12:03.848609+00:00",
+      "entry_candle": "",
+      "closed_at": "2026-12-22 12:00:00+00:00"
+    },
+    "retest|XAUUSD|4h|Bearish Order Block|SELL|2026-12-22 04:00:00+00:00": {
+      "pair": "XAUUSD",
+      "tf": "4h",
+      "symbol": "XAUUSD",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "entry": 3603.659,
+      "sl": 3630.066,
+      "tp": 3471.6240000000016,
+      "status": "active",
+      "created_at": "2026-12-22 17:59:17.633731+00:00",
+      "entry_candle": "2026-12-22 12:00:00+00:00"
+    },
+    "signal|PAXGUSDT|1m|Bearish MSS / CHoCH|SELL|2026-12-22 17:58:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "1m",
+      "symbol": "PAXGUSDT",
+      "model": "Bearish MSS / CHoCH",
+      "direction": "SELL",
+      "entry": 3569.45,
+      "sl": 3570.01,
+      "tp": 3566.649999999998,
+      "status": "active",
+      "created_at": "2026-12-22 17:59:39.673422+00:00",
       "entry_candle": ""
+    },
+    "retest|PAXGUSDT|4h|Bearish Order Block|SELL|2026-12-22 04:00:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "4h",
+      "symbol": "PAXGUSDT",
+      "model": "Bearish Order Block",
+      "direction": "SELL",
+      "entry": 3585.51,
+      "sl": 3611.64,
+      "tp": 3454.860000000002,
+      "status": "active",
+      "created_at": "2026-12-22 17:59:45.026272+00:00",
+      "entry_candle": "2026-12-22 12:00:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -23480,8 +23603,8 @@
     "candle": "2026-12-03 18:45:00+00:00"
   },
   "PAXGUSDT|1m|Bearish MSS / CHoCH|SELL": {
-    "sent_at": 1797645830.6685755,
-    "candle": "2026-12-19 02:02:00+00:00"
+    "sent_at": 1797962379.673466,
+    "candle": "2026-12-22 17:58:00+00:00"
   },
   "PAXGUSDT|1m|Bearish Mitigation Block|SELL": {
     "sent_at": 1797645831.1952,
