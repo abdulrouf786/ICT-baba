@@ -1679,12 +1679,13 @@
       "low": 1483.44,
       "high": 1527.82,
       "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "pending",
+      "status": "confirmed",
       "quality_score": 4,
       "quality_label": "STRONG \ud83d\udfe2",
       "htf_1h": "BULLISH",
       "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "confirmed_at": "2026-12-24 20:00:00+00:00"
     }
   },
   "BTCUSDT|1m|Bearish MSS / CHoCH|SELL": {
@@ -23871,6 +23872,32 @@
       "created_at": "2026-12-24 20:53:33.862434+00:00",
       "entry_candle": "2026-12-24 16:00:00+00:00",
       "closed_at": "2026-12-24 16:00:00+00:00"
+    },
+    "indicator|ETHUSDT|4h|BUY|2026-12-24 12:00:00+00:00": {
+      "pair": "ETHUSDT",
+      "tf": "4h",
+      "symbol": "ETHUSDT",
+      "model": "ICT Indicator: Bullish Sweep + MSS + FVG Retest",
+      "direction": "BUY",
+      "entry": 1560.9,
+      "sl": 1515.51,
+      "tp": 1651.6800000000003,
+      "status": "active",
+      "created_at": "2026-12-25 00:58:30.999957+00:00",
+      "entry_candle": "2026-12-24 20:00:00+00:00"
+    },
+    "retest|ETHUSDT|4h|Bullish Order Block|BUY|2026-12-24 08:00:00+00:00": {
+      "pair": "ETHUSDT",
+      "tf": "4h",
+      "symbol": "ETHUSDT",
+      "model": "Bullish Order Block",
+      "direction": "BUY",
+      "entry": 1560.9,
+      "sl": 1483.44,
+      "tp": 1948.2000000000003,
+      "status": "active",
+      "created_at": "2026-12-25 00:58:31.402731+00:00",
+      "entry_candle": "2026-12-24 20:00:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -24800,5 +24827,9 @@
   "indicator|ETHUSDT|1h|BUY|2026-12-24 09:00:00+00:00": {
     "sent_at": 1798127079.1644843,
     "candle": "2026-12-24 14:00:00+00:00"
+  },
+  "indicator|ETHUSDT|4h|BUY|2026-12-24 12:00:00+00:00": {
+    "sent_at": 1798160311.0000172,
+    "candle": "2026-12-24 20:00:00+00:00"
   }
 }
