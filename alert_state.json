@@ -69,316 +69,6 @@
     "candle": "2026-11-19 20:25:00+00:00"
   },
   "pending_retests": {
-    "BTCUSDT|1m|Bullish FVG|BUY|2026-12-24 01:53:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1m",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 47124.06,
-      "high": 47133.72,
-      "formed_at": "2026-12-24 01:53:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "BTCUSDT|1m|Bullish Mitigation Block|BUY|2026-12-24 01:54:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1m",
-      "model": "Bullish Mitigation Block",
-      "direction": "BUY",
-      "low": 47093.53,
-      "high": 47124.06,
-      "formed_at": "2026-12-24 01:54:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "BTCUSDT|1m|Bullish Order Block|BUY|2026-12-24 01:55:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1m",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 47133.72,
-      "high": 47152.4,
-      "formed_at": "2026-12-24 01:55:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "BTCUSDT|1m|Bullish FVG|BUY|2026-12-24 01:56:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1m",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 47137.48,
-      "high": 47155.52,
-      "formed_at": "2026-12-24 01:56:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "BTCUSDT|1m|Bullish Order Block|BUY|2026-12-24 01:56:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1m",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 47133.72,
-      "high": 47152.4,
-      "formed_at": "2026-12-24 01:56:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "ETHUSDT|1m|Bullish Order Block|BUY|2026-12-24 01:52:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1m",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 1529.54,
-      "high": 1530.1,
-      "formed_at": "2026-12-24 01:52:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "ETHUSDT|1m|Bullish FVG|BUY|2026-12-24 01:53:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1m",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 1530.1,
-      "high": 1530.11,
-      "formed_at": "2026-12-24 01:53:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "ETHUSDT|1m|Bullish Mitigation Block|BUY|2026-12-24 01:54:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1m",
-      "model": "Bullish Mitigation Block",
-      "direction": "BUY",
-      "low": 1529.54,
-      "high": 1530.1,
-      "formed_at": "2026-12-24 01:54:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "ETHUSDT|1m|Bullish FVG|BUY|2026-12-24 01:56:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1m",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 1530.42,
-      "high": 1531.29,
-      "formed_at": "2026-12-24 01:56:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "ETHUSDT|1m|Bullish Order Block|BUY|2026-12-24 01:56:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1m",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 1530.11,
-      "high": 1531.6,
-      "formed_at": "2026-12-24 01:56:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "XAUUSD|4h|Bullish FVG|BUY|2026-12-24 04:00:00+00:00": {
-      "pair": "XAUUSD",
-      "tf": "4h",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 3629.504,
-      "high": 3632.247,
-      "formed_at": "2026-12-24 04:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
-      "filtered_at": "2026-12-24 12:00:00+00:00"
-    },
-    "XAUUSD|4h|Bullish Order Block|BUY|2026-12-24 04:00:00+00:00": {
-      "pair": "XAUUSD",
-      "tf": "4h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 3568.014,
-      "high": 3608.683,
-      "formed_at": "2026-12-24 04:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
-      "filtered_at": "2026-12-29 04:00:00+00:00"
-    },
-    "ETHUSDT|15m|Bullish FVG|BUY|2026-12-24 07:30:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "15m",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 1544.73,
-      "high": 1548.46,
-      "formed_at": "2026-12-24 07:30:00+00:00",
-      "status": "invalidated",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "invalidated_at": "2026-12-24 20:30:00+00:00"
-    },
-    "ETHUSDT|15m|Bullish Order Block|BUY|2026-12-24 08:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "15m",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 1538.69,
-      "high": 1547.0,
-      "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "invalidated",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "invalidated_at": "2026-12-28 10:00:00+00:00"
-    },
-    "ETHUSDT|1h|Bullish Order Block|BUY|2026-12-24 05:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 1526.02,
-      "high": 1535.18,
-      "formed_at": "2026-12-24 05:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "filtered_at": "2026-12-28 09:00:00+00:00"
-    },
-    "ETHUSDT|1h|Bullish FVG|BUY|2026-12-24 06:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1h",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 1534.84,
-      "high": 1538.69,
-      "formed_at": "2026-12-24 06:00:00+00:00",
-      "status": "invalidated",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "invalidated_at": "2026-12-24 19:00:00+00:00"
-    },
-    "ETHUSDT|1h|Bullish Order Block|BUY|2026-12-24 07:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "1h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 1538.69,
-      "high": 1552.28,
-      "formed_at": "2026-12-24 07:00:00+00:00",
-      "status": "invalidated",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "invalidated_at": "2026-12-24 19:00:00+00:00"
-    },
-    "PAXGUSDT|4h|Bullish FVG|BUY|2026-12-24 04:00:00+00:00": {
-      "pair": "PAXGUSDT",
-      "tf": "4h",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 3608.36,
-      "high": 3611.23,
-      "formed_at": "2026-12-24 04:00:00+00:00",
-      "status": "confirmed",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
-      "confirmed_at": "2026-12-24 16:00:00+00:00"
-    },
-    "PAXGUSDT|4h|Bullish Order Block|BUY|2026-12-24 04:00:00+00:00": {
-      "pair": "PAXGUSDT",
-      "tf": "4h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 3553.12,
-      "high": 3591.6,
-      "formed_at": "2026-12-24 04:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
-      "filtered_at": "2026-12-29 04:00:00+00:00"
-    },
-    "BTCUSDT|1h|Bullish Order Block|BUY|2026-12-24 08:00:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "1h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 47546.5,
-      "high": 47987.9,
-      "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 3,
-      "quality_label": "MODERATE \ud83d\udfe1",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "filtered_at": "2026-12-30 05:00:00+00:00"
-    },
     "BTCUSDT|1h|Bullish FVG|BUY|2026-12-24 09:00:00+00:00": {
       "pair": "BTCUSDT",
       "tf": "1h",
@@ -458,69 +148,6 @@
       "htf_4h": "BULLISH",
       "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
       "invalidated_at": "2026-12-29 17:00:00+00:00"
-    },
-    "BTCUSDT|4h|Bullish FVG|BUY|2026-12-24 08:00:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "4h",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 47282.48,
-      "high": 47802.3,
-      "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "filtered_trend",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "filtered_at": "2026-12-28 04:00:00+00:00"
-    },
-    "BTCUSDT|4h|Bullish Order Block|BUY|2026-12-24 08:00:00+00:00": {
-      "pair": "BTCUSDT",
-      "tf": "4h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 46833.9,
-      "high": 47368.0,
-      "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "pending",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
-    },
-    "ETHUSDT|4h|Bullish FVG|BUY|2026-12-24 08:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "4h",
-      "model": "Bullish FVG",
-      "direction": "BUY",
-      "low": 1537.1,
-      "high": 1553.57,
-      "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "invalidated",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "invalidated_at": "2026-12-24 16:00:00+00:00"
-    },
-    "ETHUSDT|4h|Bullish Order Block|BUY|2026-12-24 08:00:00+00:00": {
-      "pair": "ETHUSDT",
-      "tf": "4h",
-      "model": "Bullish Order Block",
-      "direction": "BUY",
-      "low": 1483.44,
-      "high": 1527.82,
-      "formed_at": "2026-12-24 08:00:00+00:00",
-      "status": "confirmed",
-      "quality_score": 4,
-      "quality_label": "STRONG \ud83d\udfe2",
-      "htf_1h": "BULLISH",
-      "htf_4h": "BULLISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
-      "confirmed_at": "2026-12-24 20:00:00+00:00"
     },
     "BTCUSDT|4h|Bullish FVG|BUY|2026-12-24 12:00:00+00:00": {
       "pair": "BTCUSDT",
@@ -1166,12 +793,13 @@
       "low": 49836.16,
       "high": 50419.29,
       "formed_at": "2026-12-28 00:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
+      "invalidated_at": "2026-12-31 04:00:00+00:00"
     },
     "BTCUSDT|4h|Bearish FVG|SELL|2026-12-28 04:00:00+00:00": {
       "pair": "BTCUSDT",
@@ -1197,12 +825,13 @@
       "low": 49836.16,
       "high": 50419.29,
       "formed_at": "2026-12-28 04:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
+      "invalidated_at": "2026-12-31 04:00:00+00:00"
     },
     "ETHUSDT|5m|Bearish FVG|SELL|2026-12-28 10:10:00+00:00": {
       "pair": "ETHUSDT",
@@ -1260,12 +889,13 @@
       "low": 1594.05,
       "high": 1617.99,
       "formed_at": "2026-12-28 00:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
+      "invalidated_at": "2026-12-31 04:00:00+00:00"
     },
     "ETHUSDT|4h|Bearish FVG|SELL|2026-12-28 04:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -1291,12 +921,13 @@
       "low": 1594.05,
       "high": 1617.99,
       "formed_at": "2026-12-28 04:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "NEUTRAL",
-      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1"
+      "htf_label": "PARTIAL HTF ALIGNMENT \ud83d\udfe1",
+      "invalidated_at": "2026-12-31 04:00:00+00:00"
     },
     "PAXGUSDT|1m|Bearish FVG|SELL|2026-12-28 20:47:00+00:00": {
       "pair": "PAXGUSDT",
@@ -1909,12 +1540,13 @@
       "low": 3548.84,
       "high": 3557.53,
       "formed_at": "2026-12-29 16:00:00+00:00",
-      "status": "pending",
+      "status": "filtered_trend",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "filtered_at": "2026-12-31 07:00:00+00:00"
     },
     "PAXGUSDT|1h|Bearish Order Block|SELL|2026-12-29 16:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -2033,12 +1665,13 @@
       "low": 3567.202,
       "high": 3584.252,
       "formed_at": "2026-12-29 16:00:00+00:00",
-      "status": "pending",
+      "status": "filtered_trend",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "filtered_at": "2026-12-31 04:00:00+00:00"
     },
     "XAUUSD|4h|Bearish Order Block|SELL|2026-12-29 16:00:00+00:00": {
       "pair": "XAUUSD",
@@ -2063,12 +1696,13 @@
       "low": 3548.063,
       "high": 3559.017,
       "formed_at": "2026-12-29 20:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-31 04:00:00+00:00"
     },
     "XAUUSD|4h|Bearish Order Block|SELL|2026-12-30 16:00:00+00:00": {
       "pair": "XAUUSD",
@@ -2126,12 +1760,13 @@
       "low": 3519.118,
       "high": 3524.893,
       "formed_at": "2026-12-31 01:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-31 07:45:00+00:00"
     },
     "BTCUSDT|15m|Bullish Order Block|BUY|2026-12-31 00:15:00+00:00": {
       "pair": "BTCUSDT",
@@ -2472,12 +2107,13 @@
       "low": 3509.49,
       "high": 3515.98,
       "formed_at": "2026-12-31 01:00:00+00:00",
-      "status": "pending",
+      "status": "invalidated",
       "quality_score": 3,
       "quality_label": "MODERATE \ud83d\udfe1",
       "htf_1h": "BEARISH",
       "htf_4h": "BEARISH",
-      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2"
+      "htf_label": "STRONG HTF ALIGNMENT \ud83d\udfe2",
+      "invalidated_at": "2026-12-31 07:45:00+00:00"
     }
   },
   "BTCUSDT|1m|Bearish MSS / CHoCH|SELL": {
@@ -23621,9 +23257,10 @@
       "entry": 46006.02,
       "sl": 43343.18,
       "tp": 51331.69999999999,
-      "status": "active",
+      "status": "tp_hit",
       "created_at": "2026-12-17 15:24:40.036716+00:00",
-      "entry_candle": "2026-12-17 14:00:00+00:00"
+      "entry_candle": "2026-12-17 14:00:00+00:00",
+      "closed_at": "2026-12-31 07:00:00+00:00"
     },
     "retest|PAXGUSDT|1h|Bearish Order Block|SELL|2026-12-16 08:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -23732,9 +23369,10 @@
       "entry": 1462.05,
       "sl": 1425.01,
       "tp": 1647.2499999999998,
-      "status": "active",
+      "status": "tp_hit",
       "created_at": "2026-12-18 15:17:12.075443+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:00:00+00:00"
     },
     "signal|ETHUSDT|1h|Bullish Mitigation Block|BUY|2026-12-18 14:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -23745,9 +23383,10 @@
       "entry": 1462.05,
       "sl": 1425.01,
       "tp": 1647.2499999999998,
-      "status": "active",
+      "status": "tp_hit",
       "created_at": "2026-12-18 15:17:12.475647+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:00:00+00:00"
     },
     "signal|ETHUSDT|1h|Bullish IFVG|BUY|2026-12-18 14:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -23758,9 +23397,10 @@
       "entry": 1462.05,
       "sl": 1425.01,
       "tp": 1647.2499999999998,
-      "status": "active",
+      "status": "tp_hit",
       "created_at": "2026-12-18 15:17:12.876191+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:00:00+00:00"
     },
     "signal|XAUUSD|4h|Bearish MSS / CHoCH|SELL|2026-12-18 12:00:00+00:00": {
       "pair": "XAUUSD",
@@ -24681,9 +24321,10 @@
       "entry": 1560.9,
       "sl": 1515.51,
       "tp": 1651.6800000000003,
-      "status": "active",
+      "status": "tp_hit",
       "created_at": "2026-12-25 00:58:30.999957+00:00",
-      "entry_candle": "2026-12-24 20:00:00+00:00"
+      "entry_candle": "2026-12-24 20:00:00+00:00",
+      "closed_at": "2026-12-31 04:00:00+00:00"
     },
     "retest|ETHUSDT|4h|Bullish Order Block|BUY|2026-12-24 08:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -25097,9 +24738,10 @@
       "entry": 48593.23,
       "sl": 50317.25,
       "tp": 45145.19000000001,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-28 20:51:56.634386+00:00",
-      "entry_candle": "2026-12-28 16:00:00+00:00"
+      "entry_candle": "2026-12-28 16:00:00+00:00",
+      "closed_at": "2026-12-31 04:00:00+00:00"
     },
     "retest|BTCUSDT|4h|Bearish FVG|SELL|2026-12-28 04:00:00+00:00": {
       "pair": "BTCUSDT",
@@ -25426,9 +25068,10 @@
       "entry": 1537.75,
       "sl": 1614.72,
       "tp": 1383.81,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-30 00:02:22.428065+00:00",
-      "entry_candle": "2026-12-29 20:00:00+00:00"
+      "entry_candle": "2026-12-29 20:00:00+00:00",
+      "closed_at": "2026-12-31 04:00:00+00:00"
     },
     "indicator|PAXGUSDT|5m|SELL|2026-12-29 23:40:00+00:00": {
       "pair": "PAXGUSDT",
@@ -25466,9 +25109,10 @@
       "entry": 3520.903,
       "sl": 3568.364,
       "tp": 3425.9809999999993,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-30 20:41:18.517201+00:00",
-      "entry_candle": "2026-12-30 19:00:00+00:00"
+      "entry_candle": "2026-12-30 19:00:00+00:00",
+      "closed_at": "2026-12-31 07:00:00+00:00"
     },
     "signal|XAUUSD|4h|Bearish MSS / CHoCH|SELL|2026-12-30 16:00:00+00:00": {
       "pair": "XAUUSD",
@@ -25479,9 +25123,10 @@
       "entry": 3520.903,
       "sl": 3538.805,
       "tp": 3431.3929999999996,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-30 20:41:22.333818+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 04:00:00+00:00"
     },
     "signal|XAUUSD|4h|Bearish Mitigation Block|SELL|2026-12-30 16:00:00+00:00": {
       "pair": "XAUUSD",
@@ -25492,9 +25137,10 @@
       "entry": 3520.903,
       "sl": 3538.805,
       "tp": 3431.3929999999996,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-30 20:41:22.767337+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 04:00:00+00:00"
     },
     "signal|BTCUSDT|5m|Bearish MSS / CHoCH|SELL|2026-12-30 20:35:00+00:00": {
       "pair": "BTCUSDT",
@@ -25533,9 +25179,10 @@
       "entry": 3515.435,
       "sl": 3520.277,
       "tp": 3491.2249999999995,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-31 01:20:51.091686+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:45:00+00:00"
     },
     "signal|XAUUSD|15m|Bearish Mitigation Block|SELL|2026-12-31 01:00:00+00:00": {
       "pair": "XAUUSD",
@@ -25546,9 +25193,10 @@
       "entry": 3515.435,
       "sl": 3520.277,
       "tp": 3491.2249999999995,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-31 01:20:51.421003+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:45:00+00:00"
     },
     "retest|XAUUSD|4h|Bearish Order Block|SELL|2026-12-30 16:00:00+00:00": {
       "pair": "XAUUSD",
@@ -25559,9 +25207,10 @@
       "entry": 3521.328,
       "sl": 3558.897,
       "tp": 3333.483,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-31 01:20:53.505565+00:00",
-      "entry_candle": "2026-12-30 20:00:00+00:00"
+      "entry_candle": "2026-12-30 20:00:00+00:00",
+      "closed_at": "2026-12-31 04:00:00+00:00"
     },
     "signal|BTCUSDT|15m|Bullish MSS / CHoCH|BUY|2026-12-31 01:00:00+00:00": {
       "pair": "BTCUSDT",
@@ -25664,9 +25313,10 @@
       "entry": 3506.95,
       "sl": 3511.31,
       "tp": 3485.149999999999,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-31 01:21:26.825682+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:45:00+00:00"
     },
     "signal|PAXGUSDT|15m|Bearish Mitigation Block|SELL|2026-12-31 01:00:00+00:00": {
       "pair": "PAXGUSDT",
@@ -25677,9 +25327,10 @@
       "entry": 3506.95,
       "sl": 3511.31,
       "tp": 3485.149999999999,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-31 01:21:27.140408+00:00",
-      "entry_candle": ""
+      "entry_candle": "",
+      "closed_at": "2026-12-31 07:45:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
