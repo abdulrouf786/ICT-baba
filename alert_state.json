@@ -24406,9 +24406,10 @@
       "entry": 1575.14,
       "sl": 1502.67,
       "tp": 1720.0800000000002,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-24 15:44:39.164443+00:00",
-      "entry_candle": "2026-12-24 14:00:00+00:00"
+      "entry_candle": "2026-12-24 14:00:00+00:00",
+      "closed_at": "2027-01-02 16:00:00+00:00"
     },
     "signal|ETHUSDT|4h|Bullish MSS / CHoCH|BUY|2026-12-24 08:00:00+00:00": {
       "pair": "ETHUSDT",
@@ -24461,9 +24462,10 @@
       "entry": 1560.9,
       "sl": 1483.44,
       "tp": 1948.2000000000003,
-      "status": "active",
+      "status": "sl_hit",
       "created_at": "2026-12-25 00:58:31.402731+00:00",
-      "entry_candle": "2026-12-24 20:00:00+00:00"
+      "entry_candle": "2026-12-24 20:00:00+00:00",
+      "closed_at": "2027-01-02 12:00:00+00:00"
     },
     "indicator|BTCUSDT|5m|BUY|2026-12-25 07:10:00+00:00": {
       "pair": "BTCUSDT",
@@ -25545,6 +25547,32 @@
       "status": "active",
       "created_at": "2027-01-02 03:43:36.531049+00:00",
       "entry_candle": ""
+    },
+    "indicator|ETHUSDT|15m|SELL|2027-01-02 15:30:00+00:00": {
+      "pair": "ETHUSDT",
+      "tf": "15m",
+      "symbol": "ETHUSDT",
+      "model": "ICT Indicator: Bearish Sweep + MSS + FVG Retest",
+      "direction": "SELL",
+      "entry": 1491.96,
+      "sl": 1532.91,
+      "tp": 1410.06,
+      "status": "active",
+      "created_at": "2027-01-02 17:13:19.569128+00:00",
+      "entry_candle": "2027-01-02 16:45:00+00:00"
+    },
+    "indicator|PAXGUSDT|15m|SELL|2027-01-02 16:30:00+00:00": {
+      "pair": "PAXGUSDT",
+      "tf": "15m",
+      "symbol": "PAXGUSDT",
+      "model": "ICT Indicator: Bearish Sweep + MSS + FVG Retest",
+      "direction": "SELL",
+      "entry": 3528.79,
+      "sl": 3541.87,
+      "tp": 3502.63,
+      "status": "active",
+      "created_at": "2027-01-02 17:13:27.297113+00:00",
+      "entry_candle": "2027-01-02 16:45:00+00:00"
     }
   },
   "indicator|XAUUSD|1m|SELL|2026-11-04 13:07:00+00:00": {
@@ -26530,5 +26558,13 @@
   "indicator|ETHUSDT|1h|SELL|2027-01-02 00:00:00+00:00": {
     "sent_at": 1798861405.890771,
     "candle": "2027-01-02 02:00:00+00:00"
+  },
+  "indicator|ETHUSDT|15m|SELL|2027-01-02 15:30:00+00:00": {
+    "sent_at": 1798909999.569177,
+    "candle": "2027-01-02 16:45:00+00:00"
+  },
+  "indicator|PAXGUSDT|15m|SELL|2027-01-02 16:30:00+00:00": {
+    "sent_at": 1798910007.2971637,
+    "candle": "2027-01-02 16:45:00+00:00"
   }
 }
